@@ -1,6 +1,6 @@
 # XConvertX
 
-Convert images and videos from the Finder right-click menu.
+Convert images and videos from the Finder right-click menu. Free and open source.
 
 Right click one or more files, choose **Convert to**, pick a format. The converted file appears next to the original.
 
@@ -18,8 +18,7 @@ You need a Mac with Apple Silicon (M1 or newer) running macOS 15 or later.
 1. Open the [latest release](https://github.com/donbytyqi/xconvertx/releases/latest) and click **XConvertX.zip** to download it.
 2. Open your **Downloads** folder and double click **XConvertX.zip**. An app called **XConvertX** appears next to it.
 3. Open a second Finder window and click **Applications** in the sidebar. Drag **XConvertX** from Downloads into Applications.
-4. In Applications, double click **XConvertX**.
-   - If your Mac says it can't be opened, go to **System Settings > Privacy & Security**, scroll down, click **Open Anyway** next to XConvertX, then confirm.
+4. In Applications, double click **XConvertX**. If your Mac asks whether you want to open an app downloaded from the internet, click **Open**.
 5. System Settings opens. Turn on the switch for **XConvertX** under Finder extensions. You only do this once.
 
 Nothing else appears to happen, and that is normal. XConvertX has no window and no Dock icon. It lives in the right-click menu.
@@ -55,3 +54,9 @@ For developers. Requires Xcode 16 or later.
    ```
 
 4. Open XConvertX once and turn on its Finder extension.
+
+## License
+
+XConvertX is free and open source under the [MIT License](LICENSE).
+
+The app bundles an unmodified [FFmpeg](https://ffmpeg.org) binary for video conversion, built by [Martin Riedl](https://ffmpeg.martin-riedl.de). FFmpeg is a separate program licensed under the [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html); its source code is available from ffmpeg.org.
